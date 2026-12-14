@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="wed-experiences.svg">
+<rect width="800" height="600" fill="#F6F2F4"/>
+      <!-- Charm bar / Interactive studio table -->
+      <rect x="90" y="370" width="620" height="190" rx="8" fill="#FFFDFB" stroke="#E4DDD7"/>
+      <rect x="145" y="130" width="510" height="240" rx="8" fill="#FFFFFF" stroke="#E4DDD7"/>
+      <!-- Pendant charms display stand -->
+      <line x1="210" y1="205" x2="590" y2="205" stroke="#C6A45D" stroke-width="5"/>
+      <line x1="210" y1="285" x2="590" y2="285" stroke="#C6A45D" stroke-width="5"/>
+      <circle cx="245" cy="232" r="14" fill="#F5E6EC" stroke="#C6A45D" stroke-width="2"/><line x1="245" y1="205" x2="245" y2="218" stroke="#C6A45D" stroke-width="2"/><circle cx="307" cy="232" r="14" fill="#F5E6EC" stroke="#C6A45D" stroke-width="2"/><line x1="307" y1="205" x2="307" y2="218" stroke="#C6A45D" stroke-width="2"/><circle cx="369" cy="232" r="14" fill="#F5E6EC" stroke="#C6A45D" stroke-width="2"/><line x1="369" y1="205" x2="369" y2="218" stroke="#C6A45D" stroke-width="2"/><circle cx="431" cy="232" r="14" fill="#F5E6EC" stroke="#C6A45D" stroke-width="2"/><line x1="431" y1="205" x2="431" y2="218" stroke="#C6A45D" stroke-width="2"/><circle cx="493" cy="232" r="14" fill="#F5E6EC" stroke="#C6A45D" stroke-width="2"/><line x1="493" y1="205" x2="493" y2="218" stroke="#C6A45D" stroke-width="2"/><circle cx="555" cy="232" r="14" fill="#F5E6EC" stroke="#C6A45D" stroke-width="2"/><line x1="555" y1="205" x2="555" y2="218" stroke="#C6A45D" stroke-width="2"/>
+      <rect x="233" y="298" width="24" height="32" rx="12" fill="#EFE7DA" stroke="#C6A45D" stroke-width="2"/><rect x="295" y="298" width="24" height="32" rx="12" fill="#EFE7DA" stroke="#C6A45D" stroke-width="2"/><rect x="357" y="298" width="24" height="32" rx="12" fill="#EFE7DA" stroke="#C6A45D" stroke-width="2"/><rect x="419" y="298" width="24" height="32" rx="12" fill="#EFE7DA" stroke="#C6A45D" stroke-width="2"/><rect x="481" y="298" width="24" height="32" rx="12" fill="#EFE7DA" stroke="#C6A45D" stroke-width="2"/><rect x="543" y="298" width="24" height="32" rx="12" fill="#EFE7DA" stroke="#C6A45D" stroke-width="2"/>
+      <text x="400" y="175" text-anchor="middle" font-family="Georgia, serif" font-size="22" fill="#4C4649">Keepsake Station</text>
+</svg>

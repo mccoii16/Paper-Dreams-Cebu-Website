@@ -1,0 +1,6 @@
+{
+  "name": "Paper Dreams Cebu",
+  "description": "Event experiences, custom print stationery, rentals, and thoughtful celebration details in Cebu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

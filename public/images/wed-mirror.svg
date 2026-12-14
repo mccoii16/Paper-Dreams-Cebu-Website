@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="wed-mirror.svg">
+<rect width="800" height="600" fill="#F5F1EA"/>
+      <rect x="80" y="50" width="640" height="500" fill="#FCFBF8" opacity="0.65"/>
+      <!-- Gold arched selfie mirror -->
+      <path d="M275 560 L275 235 A125 125 0 0 1 525 235 L525 560 Z" fill="#EFECE7" stroke="#C6A45D" stroke-width="14"/>
+      <path d="M292 552 L292 238 A108 108 0 0 1 508 238 L508 552 Z" fill="none" stroke="#E3D7BF" stroke-width="2"/>
+      <text x="400" y="255" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="34" fill="#6F675A">Welcome</text>
+      <text x="400" y="290" text-anchor="middle" font-family="Georgia, serif" font-size="18" fill="#8C8273">to our</text>
+      <text x="400" y="330" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="36" fill="#6F675A">Wedding</text>
+      <!-- Floral clusters -->
+      <ellipse cx="265" cy="480" rx="85" ry="65" fill="#CFDAC8"/>
+      <ellipse cx="535" cy="480" rx="85" ry="65" fill="#CFDAC8"/>
+      <circle cx="240" cy="450" r="24" fill="#FFFDF8" stroke="#E5DDD0"/>
+      <circle cx="280" cy="435" r="28" fill="#FFFFFF" stroke="#E5DDD0"/>
+      <circle cx="265" cy="490" r="22" fill="#F9F3EA" stroke="#E5DDD0"/>
+      <circle cx="520" cy="440" r="26" fill="#FFFFFF" stroke="#E5DDD0"/>
+      <circle cx="555" cy="465" r="24" fill="#FFFDF8" stroke="#E5DDD0"/>
+      <circle cx="525" cy="500" r="20" fill="#F9F3EA" stroke="#E5DDD0"/>
+</svg>

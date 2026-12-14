@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" role="img" aria-label="hero-studio.svg">
+<defs>
+        <linearGradient id="sun" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#FFFDF9" stop-opacity="0.9"/><stop offset="100%" stop-color="#E7DFD3" stop-opacity="0.3"/></linearGradient>
+        <linearGradient id="kiosk" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FFFFFF"/><stop offset="100%" stop-color="#EDEAE5"/></linearGradient>
+      </defs>
+      <rect width="1200" height="750" fill="url(#sun)"/>
+      <rect x="0" y="590" width="1200" height="160" fill="#E9E3DA"/>
+      <!-- Soft sunlit architectural windows -->
+      <rect x="80" y="40" width="220" height="510" rx="4" fill="#FCFBF8" stroke="#E1DBD2" stroke-width="2"/>
+      <rect x="330" y="40" width="220" height="510" rx="4" fill="#FCFBF8" stroke="#E1DBD2" stroke-width="2"/>
+      <rect x="880" y="40" width="240" height="510" rx="4" fill="#FCFBF8" stroke="#E1DBD2" stroke-width="2"/>
+      <!-- White floral pedestals left -->
+      <rect x="210" y="390" width="90" height="200" fill="#FFFFFF" stroke="#E3DDD4"/>
+      <rect x="315" y="450" width="75" height="140" fill="#FAF8F5" stroke="#E3DDD4"/>
+      <!-- Greenery & ivory blooms -->
+      <g opacity="0.92">
+        <ellipse cx="255" cy="340" rx="95" ry="70" fill="#DCE3D5"/>
+        <circle cx="215" cy="315" r="26" fill="#FFFDF9" stroke="#E7DFD2"/>
+        <circle cx="265" cy="295" r="30" fill="#FFFFFF" stroke="#E7DFD2"/>
+        <circle cx="305" cy="335" r="24" fill="#FFFDF9" stroke="#E7DFD2"/>
+        <circle cx="240" cy="360" r="22" fill="#FBF7EE" stroke="#E7DFD2"/>
+        <circle cx="350" cy="425" r="24" fill="#FFFFFF" stroke="#E7DFD2"/>
+        <circle cx="325" cy="445" r="18" fill="#DCE3D5"/>
+      </g>
+      <!-- Modern white photo booth kiosk -->
+      <rect x="520" y="615" width="170" height="16" rx="8" fill="#DCD7CF"/>
+      <rect x="588" y="340" width="34" height="280" fill="url(#kiosk)" stroke="#DCD6CE"/>
+      <rect x="515" y="135" width="180" height="225" rx="22" fill="url(#kiosk)" stroke="#DCD6CE" stroke-width="2"/>
+      <circle cx="605" cy="175" r="14" fill="#2A282B"/>
+      <circle cx="605" cy="175" r="6" fill="#525056"/>
+      <rect x="545" y="210" width="120" height="115" rx="10" fill="#24272E"/>
+      <rect x="553" y="218" width="104" height="99" rx="6" fill="#EDF2F7"/>
+      <circle cx="605" cy="252" r="18" fill="#D85A8A" opacity="0.22"/>
+      <circle cx="605" cy="248" r="9" fill="#6E6A6E"/>
+      <path d="M585 290 C585 274 625 274 625 290" fill="#6E6A6E" opacity="0.6"/>
+      <!-- Studio softbox light -->
+      <line x1="810" y1="220" x2="760" y2="625" stroke="#3B383B" stroke-width="5"/>
+      <line x1="810" y1="220" x2="860" y2="625" stroke="#3B383B" stroke-width="5"/>
+      <line x1="810" y1="180" x2="810" y2="630" stroke="#2D2B2E" stroke-width="6"/>
+      <polygon points="735,95 855,130 825,235 710,190" fill="#FFFFFF" stroke="#454145" stroke-width="5"/>
+</svg>

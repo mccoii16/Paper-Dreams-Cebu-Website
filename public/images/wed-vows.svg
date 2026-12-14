@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="wed-vows.svg">
+<rect width="800" height="600" fill="#EFE6DC"/>
+      <!-- Silk fabric drape accent -->
+      <path d="M0 420 Q240 340 500 450 T800 400 L800 600 L0 600 Z" fill="#E6D9CC"/>
+      <!-- Her Vows booklet -->
+      <g transform="translate(170 140) rotate(-8)">
+        <rect width="215" height="295" rx="6" fill="#FAF6F0" stroke="#DDD4C8" stroke-width="2"/>
+        <path d="M-8 135 Q110 155 223 135 L223 155 Q110 175 -8 155 Z" fill="#E3D2C3" opacity="0.85"/>
+        <text x="108" y="105" text-anchor="middle" font-family="Georgia, serif" font-size="22" letter-spacing="4" fill="#5A534C">HER</text>
+        <text x="108" y="132" text-anchor="middle" font-family="Georgia, serif" font-size="22" letter-spacing="4" fill="#5A534C">VOWS</text>
+      </g>
+      <!-- His Vows booklet -->
+      <g transform="translate(410 130) rotate(7)">
+        <rect width="215" height="295" rx="6" fill="#FAF6F0" stroke="#DDD4C8" stroke-width="2"/>
+        <text x="108" y="110" text-anchor="middle" font-family="Georgia, serif" font-size="22" letter-spacing="4" fill="#5A534C">HIS</text>
+        <text x="108" y="137" text-anchor="middle" font-family="Georgia, serif" font-size="22" letter-spacing="4" fill="#5A534C">VOWS</text>
+        <path d="M55 265 Q105 215 155 190" fill="none" stroke="#9AA391" stroke-width="3"/>
+        <ellipse cx="95" cy="222" rx="14" ry="7" transform="rotate(-35 95 222)" fill="#B5BEA9"/>
+        <ellipse cx="122" cy="208" rx="14" ry="7" transform="rotate(-25 122 208)" fill="#B5BEA9"/>
+      </g>
+</svg>

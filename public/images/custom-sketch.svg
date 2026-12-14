@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="custom-sketch.svg">
+<rect width="800" height="600" fill="#F5F2F3"/>
+      <!-- Moodboard swatches, paper stocks, and ribbon -->
+      <rect x="145" y="130" width="210" height="295" rx="4" fill="#FFFFFF" stroke="#DED7DA" transform="rotate(-4 250 275)"/>
+      <rect x="330" y="120" width="225" height="310" rx="4" fill="#FAF6F2" stroke="#DED7DA" transform="rotate(4 440 275)"/>
+      <circle cx="565" cy="215" r="46" fill="#F2DCE4" stroke="#E5C8D3"/>
+      <circle cx="565" cy="315" r="46" fill="#D8E0D1" stroke="#C5D0BC"/>
+      <circle cx="565" cy="415" r="46" fill="#E8DFD3" stroke="#D8CCBD"/>
+      <line x1="365" y1="220" x2="505" y2="220" stroke="#D85A8A" stroke-width="2" transform="rotate(4 440 275)"/>
+      <line x1="365" y1="250" x2="485" y2="250" stroke="#B8B1B4" stroke-width="2" transform="rotate(4 440 275)"/>
+      <line x1="365" y1="275" x2="515" y2="275" stroke="#B8B1B4" stroke-width="2" transform="rotate(4 440 275)"/>
+</svg>

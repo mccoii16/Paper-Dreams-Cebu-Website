@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="bday-cake.svg">
+<rect width="800" height="600" fill="#F5EFE8"/>
+      <!-- Pedestal cake stand -->
+      <rect x="385" y="425" width="30" height="90" fill="#DFC39D"/>
+      <ellipse cx="400" cy="515" rx="90" ry="18" fill="#D5B68C"/>
+      <ellipse cx="400" cy="425" rx="145" ry="22" fill="#E5CBA5"/>
+      <!-- Two-tier celebration cake -->
+      <rect x="290" y="295" width="220" height="128" rx="10" fill="#FFFDF9" stroke="#E5DDD2"/>
+      <rect x="325" y="195" width="150" height="102" rx="10" fill="#FFFFFF" stroke="#E5DDD2"/>
+      <!-- Floral accents -->
+      <circle cx="335" cy="295" r="18" fill="#D9E2EC"/><circle cx="362" cy="290" r="14" fill="#F2DCE4"/>
+      <circle cx="445" cy="200" r="16" fill="#D9E2EC"/><circle cx="470" cy="215" r="12" fill="#CFDAC8"/>
+      <!-- Candles -->
+      <line x1="382" y1="150" x2="382" y2="195" stroke="#D85A8A" stroke-width="4"/>
+      <line x1="400" y1="142" x2="400" y2="195" stroke="#C8A96A" stroke-width="4"/>
+      <line x1="418" y1="152" x2="418" y2="195" stroke="#D85A8A" stroke-width="4"/>
+      <circle cx="382" cy="144" r="5" fill="#F3B86C"/><circle cx="400" cy="136" r="5" fill="#F3B86C"/><circle cx="418" cy="146" r="5" fill="#F3B86C"/>
+</svg>

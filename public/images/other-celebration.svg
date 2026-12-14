@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="other-celebration.svg">
+<rect width="800" height="600" fill="#F6F2F3"/>
+      <!-- Elegant long dining table with candles & florals -->
+      <rect x="100" y="370" width="600" height="110" rx="6" fill="#FFFFFF" stroke="#E4DDD7"/>
+      <ellipse cx="400" cy="355" rx="185" ry="22" fill="#D6DFCF"/>
+      <circle cx="315" cy="350" r="18" fill="#FFFDF9"/><circle cx="400" cy="344" r="22" fill="#FFFFFF"/><circle cx="485" cy="350" r="18" fill="#F6E4EB"/>
+      <line x1="250" y1="295" x2="250" y2="370" stroke="#C8A96A" stroke-width="4"/>
+      <line x1="550" y1="295" x2="550" y2="370" stroke="#C8A96A" stroke-width="4"/>
+      <circle cx="250" cy="288" r="6" fill="#F3B86C"/><circle cx="550" cy="288" r="6" fill="#F3B86C"/>
+</svg>

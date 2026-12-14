@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="bday-strips.svg">
+<rect width="800" height="600" fill="#F5EEF1"/>
+      <rect x="110" y="80" width="580" height="440" rx="18" fill="#FFFDFC" stroke="#E8DDE2"/>
+      <!-- Three stylized celebrant silhouettes holding photostrips -->
+      <circle cx="270" cy="235" r="46" fill="#E9D3C7"/>
+      <circle cx="400" cy="220" r="48" fill="#E1C6B8"/>
+      <circle cx="530" cy="240" r="46" fill="#E9D3C7"/>
+      <path d="M210 470 C210 340 330 340 330 470 Z" fill="#EFE0E5"/>
+      <path d="M338 470 C338 330 462 330 462 470 Z" fill="#E6D8DD"/>
+      <path d="M470 470 C470 340 590 340 590 470 Z" fill="#EFE0E5"/>
+      <!-- Held photostrips -->
+      <rect x="305" y="255" width="44" height="125" rx="4" fill="#FFFFFF" stroke="#D85A8A" stroke-width="2" transform="rotate(-7 325 315)"/>
+      <rect x="455" y="255" width="44" height="125" rx="4" fill="#FFFFFF" stroke="#D85A8A" stroke-width="2" transform="rotate(8 475 315)"/>
+      <rect x="313" y="268" width="28" height="24" fill="#F3D8E2" transform="rotate(-7 325 315)"/>
+      <rect x="313" y="300" width="28" height="24" fill="#EAE3DE" transform="rotate(-7 325 315)"/>
+      <rect x="463" y="268" width="28" height="24" fill="#EAE3DE" transform="rotate(8 475 315)"/>
+      <rect x="463" y="300" width="28" height="24" fill="#F3D8E2" transform="rotate(8 475 315)"/>
+</svg>

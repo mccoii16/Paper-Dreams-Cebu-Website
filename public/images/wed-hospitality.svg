@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="wed-hospitality.svg">
+<rect width="800" height="600" fill="#F5F0E8"/>
+      <!-- Grazing / Pica-pica tiered display -->
+      <rect x="110" y="420" width="580" height="120" rx="8" fill="#FFFDF9" stroke="#E2D9CE"/>
+      <ellipse cx="265" cy="360" rx="105" ry="26" fill="#E8DFD3" stroke="#D1C5B6"/>
+      <rect x="255" y="360" width="20" height="60" fill="#D7CCBE"/>
+      <ellipse cx="535" cy="340" rx="115" ry="28" fill="#E8DFD3" stroke="#D1C5B6"/>
+      <rect x="525" y="340" width="20" height="80" fill="#D7CCBE"/>
+      <!-- Artisanal bites shapes -->
+      <circle cx="235" cy="346" r="14" fill="#D9A87E"/><circle cx="270" cy="344" r="16" fill="#E7C29D"/><circle cx="300" cy="348" r="13" fill="#C4896B"/>
+      <circle cx="495" cy="324" r="15" fill="#E2B990"/><circle cx="535" cy="320" r="17" fill="#D85A8A" opacity="0.55"/><circle cx="572" cy="326" r="14" fill="#B5BEA9"/>
+      <rect x="355" y="375" width="90" height="45" rx="4" fill="#FAF6F0" stroke="#DDD3C7"/>
+      <text x="400" y="403" text-anchor="middle" font-family="Georgia, serif" font-size="14" fill="#5D554D">Cocktail Bites</text>
+</svg>
